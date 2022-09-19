@@ -168,7 +168,7 @@
     {
       "version": 1,
       "type": "window",
-      "query": "mutation {\n  moveDocumentToFolder(\n    document_id: \"ID_DO_DOCUMENTO\",\n    folder_id: \"ID_DA_PASTA_DE_DESTINO\"\n  )\n}",
+      "query": "mutation {\n  moveDocumentToFolder(\n    document_id: \"ID_DO_DOCUMENTO\",\n    # current_folder_id: \"ID_DA_PASTA_ATUAL\",\n    folder_id: \"ID_DA_PASTA_DE_DESTINO\",\n    # context: \"ORGANIZATION\"\n  )\n}",
       "apiUrl": "{{endpointURL}}",
       "variables": "{}",
       "subscriptionUrl": "",
