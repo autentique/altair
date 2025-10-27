@@ -5,7 +5,8 @@
     "module": "es2015",
     "baseUrl": "",
     "types": [],
-    "allowSyntheticDefaultImports": true
+    "allowSyntheticDefaultImports": true,
+    "skipLibCheck": true
   },
   "exclude": [
     "test.ts",

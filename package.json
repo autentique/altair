@@ -72,7 +72,7 @@
     "body-parser": "^1.19.0",
     "bootstrap": "^4.3.1",
     "codemirror": "^5.48.0",
-    "codemirror-graphql": "^0.11.1",
+    "codemirror-graphql": "^0.8.3",
     "comment-regex": "^1.0.1",
     "cookie-parser": "^1.4.4",
     "core-js": "^3.1.4",
@@ -82,6 +82,7 @@
     "file-dialog": "^0.0.7",
     "file-saver": "^2.0.2",
     "graphql": "^14.4.2",
+    "graphql-config": "^3.2.0",
     "graphql-query-compress": "^1.2.2",
     "marked": "^0.7.0",
     "memoizee": "^0.4.14",
@@ -110,8 +111,7 @@
     "to-snake-case": "^1.0.0",
     "uuid": "^3.3.2",
     "valid-url": "^1.0.9",
-    "zone.js": "^0.9.1",
-    "graphql-config": "^3.2.0"
+    "zone.js": "^0.8.26"
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "~0.801.2",
@@ -128,6 +128,7 @@
     "chai": "^4.2.0",
     "chai-as-promised": "^7.1.1",
     "codelyzer": "^5.1.0",
+    "firebase-tools": "9.2.0",
     "jasmine-core": "^3.4.0",
     "jasmine-spec-reporter": "~4.2.1",
     "karma": "^4.2.0",

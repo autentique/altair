@@ -2,7 +2,7 @@ import isElectron from './utils/is_electron';
 
 const isTranslateMode = window['__ALTAIR_TRANSLATE__'];
 const defaultHeaders = {
-  'Authorization': 'Bearer SUA_CHAVE_DE_API'
+  'Authorization': 'Bearer YOUR_API_KEY_HERE'
 };
 
 export default {
@@ -40,7 +40,7 @@ export default {
   defaultHeaders,
   isWebApp: window['__ALTAIR_WEB_APP__'],
   initialData: {
-    url: window['__ALTAIR_ENDPOINT_URL__'] || '{{endpointURL}}',
+    url: window['__ALTAIR_ENDPOINT_URL__'] || 'https://api.autentique.com.br/v2/graphql',
     subscriptionsEndpoint: window['__ALTAIR_SUBSCRIPTIONS_ENDPOINT__'] || '',
     query: window['__ALTAIR_INITIAL_QUERY__'] || '',
     variables: window['__ALTAIR_INITIAL_VARIABLES__'] || '',
